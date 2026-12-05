@@ -51,7 +51,7 @@
     "data/matches.csv": "fad6d9382e9226078dd841b345fc66a90b26ebc514b0d4bb6d889d7637185daa",
     "data/events.csv": "2a2d34b6f244693eb1a321ea12d893b41d7e9130cd90f873fee73b0eefc28225",
     "data/centuries.csv": "c27f2926826fb83b34c453e0b6a08236d403de338c5c2962f71c95e5323930d5",
-    "data/names_zh.json": "9fd4467820dbe07fc62c6ce67abfb5789dfd13f5536ec53cce0c4043a656c289",
+    "data/names_zh.json": "70bfbbff246387bd58eceffeb73d0a07b4ccbbb2cd0ce12301cbf927f7878107",
     "data/snooker_org_mapping.json": "e156781e991544a666d7f3a15afd2b224fc47abfcac4da2d2189068b33ecca14",
     "src/model.py": "ab6db129855802898b9a7ad6ac2096cbd03127a879cb6256c49fc57341cd0e42",
     "src/parse_matches.py": "d97441a0276783e609400397ecff1b988c27e99b4076972c77e35fb8b2dc59c8",
