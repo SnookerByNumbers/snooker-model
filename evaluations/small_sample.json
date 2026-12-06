@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-26",
+  "as_of": "2026-12-05",
   "grouping": "minimum_of_two_players_pre_event_time_weighted_frames",
   "bootstrap": {
     "unit": "event",
@@ -15,11 +15,11 @@
   "groups": [
     {
       "group": "全部",
-      "matches": 1333,
+      "matches": 1363,
       "variants": [
         {
           "lam": 8,
-          "log_loss": 0.620708415615829,
+          "log_loss": 0.6186666681708741,
           "delta_vs_selected": 0.0,
           "event_bootstrap_interval95": [
             0.0,
@@ -28,29 +28,29 @@
         },
         {
           "lam": 16,
-          "log_loss": 0.6213314914125514,
-          "delta_vs_selected": 0.000623075796722279,
+          "log_loss": 0.6194318168250272,
+          "delta_vs_selected": 0.0007651486541531126,
           "event_bootstrap_interval95": [
-            -0.002555400408441594,
-            0.0037529439416162697
+            -0.002479796900427574,
+            0.0039041051781496627
           ]
         },
         {
           "lam": 32,
-          "log_loss": 0.6246281103007763,
-          "delta_vs_selected": 0.003919694684947231,
+          "log_loss": 0.6229165834219923,
+          "delta_vs_selected": 0.004249915251118119,
           "event_bootstrap_interval95": [
-            -0.0030028070917076043,
-            0.010940437902518325
+            -0.002667631365807747,
+            0.011072012263789887
           ]
         },
         {
           "lam": 64,
-          "log_loss": 0.6321390430921925,
-          "delta_vs_selected": 0.011430627476363416,
+          "log_loss": 0.6306559698744708,
+          "delta_vs_selected": 0.011989301703596657,
           "event_bootstrap_interval95": [
-            0.0005100422482277973,
-            0.022628476251742816
+            0.000965648875770904,
+            0.022611365743297175
           ]
         }
       ]
@@ -73,8 +73,8 @@
           "log_loss": 0.5727830972794886,
           "delta_vs_selected": 0.0034921476893150657,
           "event_bootstrap_interval95": [
-            -0.0081476266399863,
-            0.01899454829117527
+            -0.008408451341952691,
+            0.018878284724121463
           ]
         },
         {
@@ -82,8 +82,8 @@
           "log_loss": 0.5832892577126818,
           "delta_vs_selected": 0.013998308122508222,
           "event_bootstrap_interval95": [
-            -0.01098181024364083,
-            0.05001619954789351
+            -0.011626400005175543,
+            0.04986989388241899
           ]
         },
         {
@@ -91,19 +91,19 @@
           "log_loss": 0.6021796068969487,
           "delta_vs_selected": 0.032888657306775246,
           "event_bootstrap_interval95": [
-            -0.005671195122704176,
-            0.09314353566661458
+            -0.006547099057221706,
+            0.09291785397018817
           ]
         }
       ]
     },
     {
       "group": "250–500 折算局",
-      "matches": 544,
+      "matches": 551,
       "variants": [
         {
           "lam": 8,
-          "log_loss": 0.6157387601501734,
+          "log_loss": 0.6138007480265809,
           "delta_vs_selected": 0.0,
           "event_bootstrap_interval95": [
             0.0,
@@ -112,40 +112,40 @@
         },
         {
           "lam": 16,
-          "log_loss": 0.6159380972006591,
-          "delta_vs_selected": 0.000199337050485891,
+          "log_loss": 0.6141930208963282,
+          "delta_vs_selected": 0.00039227286974762905,
           "event_bootstrap_interval95": [
-            -0.0029804235931836557,
-            0.003087855036739716
+            -0.0026976450697526965,
+            0.0032698966784347897
           ]
         },
         {
           "lam": 32,
-          "log_loss": 0.6185259622511677,
-          "delta_vs_selected": 0.002787202100994299,
+          "log_loss": 0.6170566786015101,
+          "delta_vs_selected": 0.00325593057492945,
           "event_bootstrap_interval95": [
-            -0.004880622835925323,
-            0.009712807593888621
+            -0.004173614178298721,
+            0.010186384872400806
           ]
         },
         {
           "lam": 64,
-          "log_loss": 0.6256902992196953,
-          "delta_vs_selected": 0.009951539069522015,
+          "log_loss": 0.6245508710116596,
+          "delta_vs_selected": 0.010750122985078797,
           "event_bootstrap_interval95": [
-            -0.0031709417499970363,
-            0.021895017920147558
+            -0.001745614749251895,
+            0.022615443591742924
           ]
         }
       ]
     },
     {
       "group": "至少 500 折算局",
-      "matches": 513,
+      "matches": 536,
       "variants": [
         {
           "lam": 8,
-          "log_loss": 0.6536415797413606,
+          "log_loss": 0.6490935717674768,
           "delta_vs_selected": 0.0,
           "event_bootstrap_interval95": [
             0.0,
@@ -154,29 +154,29 @@
         },
         {
           "lam": 16,
-          "log_loss": 0.653170406094802,
-          "delta_vs_selected": -0.0004711736465584509,
+          "log_loss": 0.6488378301669709,
+          "delta_vs_selected": -0.0002557416005059877,
           "event_bootstrap_interval95": [
-            -0.0023659428027524246,
-            0.001440129253857134
+            -0.002079798333863659,
+            0.0016416665762181586
           ]
         },
         {
           "lam": 32,
-          "log_loss": 0.6533397903267045,
-          "delta_vs_selected": -0.00030178941465595997,
+          "log_loss": 0.6493455935933642,
+          "delta_vs_selected": 0.0002520218258873152,
           "event_bootstrap_interval95": [
-            -0.00491554084968177,
-            0.004403550718015416
+            -0.004202549482363122,
+            0.00489529393470131
           ]
         },
         {
           "lam": 64,
-          "log_loss": 0.6550960042160242,
-          "delta_vs_selected": 0.0014544244746637226,
+          "log_loss": 0.6515951222162714,
+          "delta_vs_selected": 0.002501550448794513,
           "event_bootstrap_interval95": [
-            -0.006504894824074893,
-            0.00971632756023753
+            -0.005281140070414618,
+            0.010687411142529286
           ]
         }
       ]
@@ -187,77 +187,77 @@
       "rank": 1,
       "name": "Judd Trump",
       "nat": "ENG",
-      "elo": 1578.0905929673345,
-      "elo_sd": 10.532168464379176,
-      "frame_vs_typical_pro": 0.6105264323682555,
-      "matches_past_year": 57,
-      "frames": 2129,
-      "weighted_frames": 1426.656233384132,
-      "frames_past_year": 507,
+      "elo": 1579.0188766929368,
+      "elo_sd": 10.453896256336398,
+      "frame_vs_typical_pro": 0.6117963087244346,
+      "matches_past_year": 61,
+      "frames": 2166,
+      "weighted_frames": 1455.5515385440835,
+      "frames_past_year": 544,
       "elo_since": null,
-      "rank_mean": 1.17825,
+      "rank_mean": 1.13185,
       "rank_median": 1,
       "rank_low": 1,
       "rank_high": 2,
-      "top5_probability": 0.99975,
+      "top5_probability": 0.99985,
       "top16_probability": 1.0
     },
     {
       "rank": 2,
       "name": "Zhao Xintong",
       "nat": "CHN",
-      "elo": 1559.978322190259,
-      "elo_sd": 12.909978070768412,
-      "frame_vs_typical_pro": 0.5854683936724143,
-      "matches_past_year": 79,
-      "frames": 1033,
-      "weighted_frames": 839.7684361070148,
-      "frames_past_year": 598,
+      "elo": 1557.5500793300484,
+      "elo_sd": 12.828194818566535,
+      "frame_vs_typical_pro": 0.5820719767389223,
+      "matches_past_year": 81,
+      "frames": 1049,
+      "weighted_frames": 850.9977935712116,
+      "frames_past_year": 614,
       "elo_since": null,
-      "rank_mean": 2.9407,
-      "rank_median": 2,
+      "rank_mean": 3.28335,
+      "rank_median": 3,
       "rank_low": 1,
       "rank_high": 8,
-      "top5_probability": 0.9133,
-      "top16_probability": 1.0
+      "top5_probability": 0.8744,
+      "top16_probability": 0.9998
     },
     {
       "rank": 8,
       "name": "Chang Bingyu",
       "nat": "CHN",
-      "elo": 1535.3747242546385,
-      "elo_sd": 16.844058397676502,
-      "frame_vs_typical_pro": 0.550733130995035,
-      "matches_past_year": 49,
-      "frames": 528,
-      "weighted_frames": 450.729134415429,
-      "frames_past_year": 351,
+      "elo": 1540.4999646364724,
+      "elo_sd": 16.321932578191845,
+      "frame_vs_typical_pro": 0.5580215698842224,
+      "matches_past_year": 53,
+      "frames": 565,
+      "weighted_frames": 485.16858618771016,
+      "frames_past_year": 388,
       "elo_since": null,
-      "rank_mean": 8.7,
-      "rank_median": 8,
+      "rank_mean": 7.30585,
+      "rank_median": 7,
       "rank_low": 2,
-      "rank_high": 20,
-      "top5_probability": 0.28225,
-      "top16_probability": 0.93675
+      "rank_high": 17,
+      "top5_probability": 0.3921,
+      "top16_probability": 0.96935
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Wu Yize",
       "nat": "CHN",
-      "elo": 1528.589362580711,
-      "elo_sd": 11.756279754891043,
-      "frame_vs_typical_pro": 0.5410507886204013,
-      "matches_past_year": 73,
-      "frames": 1410,
-      "weighted_frames": 1034.036355260594,
-      "frames_past_year": 584,
+      "elo": 1530.2144236645352,
+      "elo_sd": 11.606127755682541,
+      "frame_vs_typical_pro": 0.5433727668360943,
+      "matches_past_year": 77,
+      "frames": 1450,
+      "weighted_frames": 1068.1620956339268,
+      "frames_past_year": 624,
       "elo_since": null,
-      "rank_mean": 10.35415,
+      "rank_mean": 9.9083,
       "rank_median": 10,
       "rank_low": 4,
-      "rank_high": 18,
-      "top5_probability": 0.0726,
-      "top16_probability": 0.9511
+      "rank_high": 17,
+      "top5_probability": 0.0904,
+      "top16_probability": 0.9653
     }
   ],
   "sensitivity": [
@@ -267,22 +267,22 @@
         {
           "name": "Judd Trump",
           "rank": 1,
-          "elo": 1578.0905929673345
+          "elo": 1579.0188766929368
         },
         {
           "name": "Zhao Xintong",
           "rank": 2,
-          "elo": 1559.978322190259
+          "elo": 1557.5500793300484
         },
         {
           "name": "Chang Bingyu",
           "rank": 8,
-          "elo": 1535.3747242546385
+          "elo": 1540.4999646364724
         },
         {
           "name": "Wu Yize",
-          "rank": 10,
-          "elo": 1528.589362580711
+          "rank": 9,
+          "elo": 1530.2144236645352
         }
       ]
     },
@@ -292,22 +292,22 @@
         {
           "name": "Judd Trump",
           "rank": 1,
-          "elo": 1575.0459242735421
+          "elo": 1576.2730618171515
         },
         {
           "name": "Zhao Xintong",
           "rank": 2,
-          "elo": 1555.4516798190575
+          "elo": 1553.5379666041774
         },
         {
           "name": "Chang Bingyu",
           "rank": 8,
-          "elo": 1530.8566596352034
+          "elo": 1536.1022615929235
         },
         {
           "name": "Wu Yize",
-          "rank": 10,
-          "elo": 1526.7176587733823
+          "rank": 9,
+          "elo": 1528.689251121276
         }
       ]
     },
@@ -317,22 +317,22 @@
         {
           "name": "Judd Trump",
           "rank": 1,
-          "elo": 1570.7510905516392
+          "elo": 1571.6827833889702
         },
         {
           "name": "Zhao Xintong",
           "rank": 2,
-          "elo": 1549.1966036927763
+          "elo": 1547.2753931427044
         },
         {
           "name": "Chang Bingyu",
           "rank": 8,
-          "elo": 1525.0477145245213
+          "elo": 1529.578037028618
         },
         {
           "name": "Wu Yize",
-          "rank": 10,
-          "elo": 1524.6410020334818
+          "rank": 9,
+          "elo": 1526.236305882801
         }
       ]
     },
@@ -342,22 +342,22 @@
         {
           "name": "Judd Trump",
           "rank": 1,
-          "elo": 1562.7489968312234
+          "elo": 1563.8756956268733
         },
         {
           "name": "Zhao Xintong",
           "rank": 3,
-          "elo": 1539.4852982917557
+          "elo": 1538.1650884685127
         },
         {
           "name": "Chang Bingyu",
-          "rank": 10,
-          "elo": 1516.944452972105
+          "rank": 9,
+          "elo": 1520.9885601063975
         },
         {
           "name": "Wu Yize",
           "rank": 8,
-          "elo": 1520.2697049233489
+          "elo": 1521.9891262927026
         }
       ]
     }
