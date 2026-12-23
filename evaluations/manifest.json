@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "data": {
-    "matches": 8064,
-    "frames": 55932,
+    "matches": 8095,
+    "frames": 56107,
     "players": 299,
     "first_date": "2023-06-26",
-    "last_date": "2026-12-17"
+    "last_date": "2026-12-22"
   },
   "backtest_since": "2025-07-01",
   "configurations": 46,
@@ -14,11 +14,11 @@
     "lam": 8,
     "home": false,
     "championship_league": true,
-    "n_matches": 1420,
+    "n_matches": 1427,
     "n_events": 31,
-    "log_loss": 0.6172927798182747,
-    "brier": 0.2148169997927239,
-    "accuracy": 0.6626760563380282,
+    "log_loss": 0.6175329642138779,
+    "brier": 0.214930756998401,
+    "accuracy": 0.662228451296426,
     "selected": true
   },
   "selection": {
@@ -34,10 +34,10 @@
       "home": false,
       "championship_league": true
     },
-    "difference": -0.00033977536362848437,
+    "difference": -0.00035950005035299056,
     "interval_95": [
-      -0.003129464765184847,
-      0.00271186590096256
+      -0.00314205192597871,
+      0.0027006943244334888
     ],
     "events": 31,
     "rule": "kept the incumbent: the difference is within the interval"
@@ -48,10 +48,10 @@
     "scipy": "1.17.1"
   },
   "sha256": {
-    "data/matches.csv": "6c99f4d8358c8244cbdf32009e65822bf7a9b750c3ec0731e855df59f66984c0",
+    "data/matches.csv": "95a08d4e15e76fc430c91c7cad4a6256739975df28b8e8dd23199f7b89a01d43",
     "data/events.csv": "125df7b2683f49ba77f1aa52aa3faf4dbf41a863aca4f0def58ce52e9ee20f03",
-    "data/centuries.csv": "6f2d691046cd2196818688dc9a6e61e817950794425cf1bfe2a06e7525cfaa08",
-    "data/names_zh.json": "1108c26e9cac0546139af747296b95fda3a2c2bf062fd5a9c8237a3d54454e73",
+    "data/centuries.csv": "ba3d69cc4e5ca08c5ad02e1cf56a984d336bd99018403088dc841b3ba289d508",
+    "data/names_zh.json": "4c52dbc1a578108ce45464c73c2a0dd9948635fb8d71c46e054f4e1cfee67b43",
     "data/snooker_org_mapping.json": "e156781e991544a666d7f3a15afd2b224fc47abfcac4da2d2189068b33ecca14",
     "src/model.py": "ab6db129855802898b9a7ad6ac2096cbd03127a879cb6256c49fc57341cd0e42",
     "src/parse_matches.py": "d97441a0276783e609400397ecff1b988c27e99b4076972c77e35fb8b2dc59c8",
@@ -64,10 +64,10 @@
     "src/evaluate.py": "dd96333ab6067559db0083221e7ab6a2ec4d086749b3c02b6f272cdb3e25299a",
     "src/fetch_snooker_org.py": "6286847548759a13811c95b38187939dd9f1a29088ce127c5bba5c1a825ec848",
     "src/enrich_snooker_org.py": "ad8699987e7b140d6c9de36e04fb3fdfb20e1e4a641274480029003424c06baf",
-    "evaluations/backtest.json": "fccf7e65b0d06d3595d20b87c996024c2e5dad426343e510c26c2f52a3467178",
-    "evaluations/summary.md": "49ae86dd2dbdea7be0b04736855814f1071294219f2c8d652176c987f8dc59e3",
-    "evaluations/ratings.json": "2095f5e55617fa6e5d8f1c23a0e99b848b0d11c75e367784f9bf29f6bb8a644a",
-    "evaluations/small_sample.json": "8b2e6a4f85ce809dc250b770201bf2d27553272a9915676ac124e3faba12d54e",
-    "evaluations/small_sample.md": "75b3170457d57a8a787988658c152bca721734b1ba0623654d300a5e63626bda"
+    "evaluations/backtest.json": "dd6508789f3ca9257e75b8f6b3da15572bd155339b3cb3a3154ab3220976a819",
+    "evaluations/summary.md": "0878fa46289a58d8a9fa4828c7ff36539fa48c913ce2a5cd72d8e8ccfbb64478",
+    "evaluations/ratings.json": "1703f8f55faa4ba17b4b70baf91b042986435ef81b3d88edfbb98ce61247a044",
+    "evaluations/small_sample.json": "9261a5ed6fa546f50dedeac0c7514968b3045cd529c776004d94dd59d299a227",
+    "evaluations/small_sample.md": "f2b13a80dd02cf93d0282b778fa7b35906f3adf602e6a23f3e341881e313aa4d"
   }
 }
